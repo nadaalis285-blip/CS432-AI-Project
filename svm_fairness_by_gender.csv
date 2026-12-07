@@ -1,0 +1,5 @@
+group,students,accuracy,errors,negative_students,negative_found
+Female,452,0.9801,9,16,16
+Male,398,0.9749,10,12,12
+Non-Binary,30,0.9667,1,3,3
+Prefer not to say,20,0.85,3,2,2
