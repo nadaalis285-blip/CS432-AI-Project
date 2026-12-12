@@ -1,0 +1,2 @@
+model,accuracy,precision_macro,recall_macro,f1_macro
+Decision Tree,0.97,0.9284423796618918,0.9446575361983593,0.9358508309969916
