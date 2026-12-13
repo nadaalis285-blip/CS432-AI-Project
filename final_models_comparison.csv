@@ -1,0 +1,4 @@
+Model,Accuracy,Precision (Macro),Recall (Macro),F1-Score (Macro)
+"SVM (RBF, C=10)",0.9744,0.9305,0.9666,0.9475
+Decision Tree (max_depth=15),0.97,0.9284,0.9447,0.9359
+KNN (K=11),0.9467,0.8979,0.8652,0.8806

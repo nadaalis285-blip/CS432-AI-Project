@@ -1,0 +1,2 @@
+model,accuracy,precision_macro,recall_macro,f1_macro
+KNN (K=11),0.9467,0.8979,0.8652,0.8806
