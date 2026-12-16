@@ -2,15 +2,7 @@
 
 A machine learning project that predicts whether a student's social media use has a **Beneficial**, **Neutral**, or **Negative** overall impact (`Overall_Impact`), using sleep, stress, mental health, and usage habits.
 
-## Team
 
-| Member | Name | Role |
-|---|---|---|
-| Member 1 | Milaf Fahad Alajlan | Exploratory Data Analysis (EDA), GitHub repository, final notebook |
-| Member 2 | Retaj | Data preprocessing and ethical use of data |
-| Member 3 | Nada | Model A: Decision Tree |
-| Member 4 | Nourah ALmutairi | Model B: SVM, ethics in AI |
-| Member 5 | Sarah | Model C: KNN, model comparison, conclusion |
 
 ## Dataset
 
